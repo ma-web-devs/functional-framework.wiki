@@ -1,0 +1,1 @@
+&copy; 2017 [MA Web Developers](https://www.meetup.com/Web-Development-Hackathon-Group/)
